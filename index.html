@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENWER MEDIA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{padding:22px;background:#181818;border-bottom:1px solid #bd963f}
+.logo{font-size:27px;font-weight:bold;color:#d9b45b}
+.logo span{color:white}
+nav{margin-top:18px;display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none}
+.hero{padding:45px 20px;background:linear-gradient(120deg,#292016,#101010)}
+h1{font-size:34px}
+.gold{color:#d9b45b}
+input{width:100%;padding:15px;border-radius:9px;border:1px solid #bd963f;background:#222;color:white;margin:15px 0}
+h2{padding:0 15px}
+.movies{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;padding:15px}
+.movie{background:#202020;border-radius:10px;overflow:hidden;padding-bottom:14px}
+.poster{height:125px;background:linear-gradient(135deg,#40321b,#111);display:flex;align-items:center;justify-content:center;color:#d9b45b;font-size:35px}
+.movie h3{font-size:15px;padding:0 10px}
+.movie a{display:block;margin:10px;padding:11px;text-align:center;background:#b58b36;color:black;text-decoration:none;border-radius:7px;font-weight:bold}
+footer{text-align:center;padding:30px;color:#aaa;background:#181818}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">ENWER <span>MEDIA</span></div>
+<nav>
+<a href="#">Bosh sahifa</a>
+<a href="#movies">Kinolar</a>
+<a href="#premium">Premium</a>
+</nav>
+</header>
+
+<section class="hero">
+<p class="gold">KINO OLAMIGA XUSH KELIBSIZ</p>
+<h1>Sevimli kinolaringiz <span class="gold">shu yerda!</span></h1>
+<p>Eng sara kinolar bir joyda.</p>
+</section>
+
+<h2>🔎 Kino qidirish</h2>
+<div style="padding:0 15px">
+<input id="search" placeholder="Kino nomini yozing...">
+</div>
+
+<h2 id="movies">🎬 Mashhur kinolar</h2>
+<div class="movies" id="catalog">
+<div class="movie">
+<div class="poster">🎬</div>
+<h3>Hayot-mamot o‘yinlari 1</h3>
+<a href="https://t.me/enwer_media_bot?start=film_12">Kino olish</a>
+</div>
+<div class="movie">
+<div class="poster">🎬</div>
+<h3>Hayot-mamot o‘yinlari 2</h3>
+<a href="https://t.me/enwer_media_bot?start=film_13">Kino olish</a>
+</div>
+<div class="movie">
+<div class="poster">🎬</div>
+<h3>Hayot-mamot o‘yinlari 3</h3>
+<a href="https://t.me/enwer_media_bot?start=film_14">Kino olish</a>
+</div>
+<div class="movie">
+<div class="poster">🎬</div>
+<h3>Hayot-mamot o‘yinlari 4</h3>
+<a href="https://t.me/enwer_media_bot?start=film_15">Kino olish</a>
+</div>
+</div>
+
+<section id="premium" class="hero">
+<h2 class="gold">ENWER PREMIUM</h2>
+<p>Maxsus kinolar va Premium imkoniyatlar.</p>
+<p>1 oy — 15 000 so‘m</p>
+<p>3 oy — 35 000 so‘m</p>
+<p>6 oy — 60 000 so‘m</p>
+<a href="https://t.me/enwer_media_bot" style="color:#e3bd60">Premium olish →</a>
+</section>
+
+<footer>
+<div class="logo">ENWER MEDIA</div>
+<p>Kino olami bir joyda.</p>
+<p>© 2026 ENWER MEDIA</p>
+</footer>
+
+<script>
+document.getElementById('search').addEventListener('input',function(){
+let q=this.value.toLowerCase();
+document.querySelectorAll('.movie').forEach(m=>{
+m.style.display=m.innerText.toLowerCase().includes(q)?'block':'none';
+});
+});
+</script>
+</body>
+</html>
